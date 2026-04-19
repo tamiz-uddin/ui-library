@@ -1,0 +1,49 @@
+# Getting Started
+
+Learn how to install and configure dynui in your project.
+
+## Installation
+
+Install dynui via your favorite package manager:
+
+```bash
+npm install dynui
+# or
+pnpm add dynui
+# or
+yarn add dynui
+```
+
+## Basic Usage
+
+1. **Import the styles**: In your root entry file (e.g., `main.tsx` or `_app.tsx`), import the compiled CSS.
+
+```tsx
+import 'dynui/dist/style.css';
+```
+
+2. **Use components**: Import components directly from `dynui`.
+
+```tsx
+import { Button } from 'dynui';
+
+export default function Home() {
+  return (
+    <Button variant="primary">
+      Get Started
+    </Button>
+  );
+}
+```
+
+## TypeScript
+
+dynui is written in TypeScript and provides full type support out of the box.
+
+```tsx
+import { ButtonProps } from 'dynui';
+
+const MyButton: React.FC<ButtonProps> = (props) => {
+  return <Button {...props} />;
+};
+```
