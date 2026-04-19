@@ -1,0 +1,14 @@
+{
+  "name": "dynui-monorepo",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint"
+  },
+  "devDependencies": {
+    "@types/mdx": "^2.0.13",
+    "prettier": "^3.0.0",
+    "typescript": "^5.0.0"
+  }
+}

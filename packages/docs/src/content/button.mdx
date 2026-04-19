@@ -1,0 +1,63 @@
+import { Button } from 'dynui';
+
+# Button
+
+Buttons allow users to take actions, and make choices, with a single tap.
+
+## Examples
+
+### Variants
+
+<ComponentPreview code={`import { Button } from 'dynui';
+
+<div className="flex gap-4">
+  <Button variant="primary">Primary</Button>
+  <Button variant="default">Default</Button>
+  <Button variant="dashed">Dashed</Button>
+  <Button variant="text">Text</Button>
+  <Button variant="link">Link</Button>
+</div>`}>
+  <div className="flex gap-4">
+    <Button variant="primary">Primary</Button>
+    <Button variant="default">Default</Button>
+    <Button variant="dashed">Dashed</Button>
+    <Button variant="text">Text</Button>
+    <Button variant="link">Link</Button>
+  </div>
+</ComponentPreview>
+
+### Sizes
+
+<ComponentPreview code={`import { Button } from 'dynui';
+
+<div className="flex items-center gap-4">
+  <Button size="large">Large</Button>
+  <Button size="middle">Middle</Button>
+  <Button size="small">Small</Button>
+</div>`}>
+  <div className="flex items-center gap-4">
+    <Button size="large">Large</Button>
+    <Button size="middle">Middle</Button>
+    <Button size="small">Small</Button>
+  </div>
+</ComponentPreview>
+
+### Danger
+
+<ComponentPreview code={`<Button danger>Danger Default</Button>
+<Button variant="primary" danger>Danger Primary</Button>`}>
+  <div className="flex gap-4">
+    <Button danger>Danger Default</Button>
+    <Button variant="primary" danger>Danger Primary</Button>
+  </div>
+</ComponentPreview>
+
+## Props
+
+| Property | Description | Type | Default |
+| :--- | :--- | :--- | :--- |
+| `variant` | Set button variant | `primary \| default \| dashed \| text \| link` | `default` |
+| `size` | Set button size | `large \| middle \| small` | `middle` |
+| `danger` | Set the danger state of button | `boolean` | `false` |
+| `disabled` | Set the disabled state of button | `boolean` | `false` |
+| `onClick` | Set the handler to handle click event | `(event) => void` | - |

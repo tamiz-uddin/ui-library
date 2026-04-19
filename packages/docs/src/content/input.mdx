@@ -1,0 +1,43 @@
+import { Input } from 'dynui';
+
+# Input
+
+A basic widget for getting the user input is a text field.
+
+## Examples
+
+### Basic Usage
+
+<ComponentPreview code={`import { Input } from 'dynui';
+
+<Input placeholder="Basic usage" />`}>
+  <div className="w-full max-w-sm">
+    <Input placeholder="Basic usage" />
+  </div>
+</ComponentPreview>
+
+### Password
+
+<ComponentPreview code={`<Input type="password" placeholder="Input password" />`}>
+  <div className="w-full max-w-sm">
+    <Input type="password" placeholder="Input password" />
+  </div>
+</ComponentPreview>
+
+### Disabled
+
+<ComponentPreview code={`<Input disabled placeholder="Disabled input" />`}>
+  <div className="w-full max-w-sm">
+    <Input disabled placeholder="Disabled input" />
+  </div>
+</ComponentPreview>
+
+## Props
+
+| Property | Description | Type | Default |
+| :--- | :--- | :--- | :--- |
+| `placeholder` | The placeholder of input | `string` | - |
+| `type` | The type of input | `string` | `text` |
+| `disabled` | Whether the input is disabled | `boolean` | `false` |
+| `value` | The input content value | `string` | - |
+| `onChange` | The callback function that is triggered when the input value changes | `function(e)` | - |
